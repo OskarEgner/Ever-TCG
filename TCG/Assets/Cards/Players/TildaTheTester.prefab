@@ -140,7 +140,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: '250
+  m_text: 'MAX
 
 '
   m_isRightToLeft: 0
@@ -569,7 +569,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Tim The tester
+  m_text: Tilda The Tester
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -652,7 +652,7 @@ GameObject:
   - component: {fileID: 6543781549772784523}
   - component: {fileID: 2078481524345577879}
   m_Layer: 5
-  m_Name: TestPlayer
+  m_Name: TildaTheTester
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -690,8 +690,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 242ace393163c5b4f8be8eeac923da56, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Card
+  newCard: 1
+  maxHealthText: {fileID: 6572724459314283450}
   maxHealth: 250
+  lightText: {fileID: 1590059024809085384}
+  lightName: Tilda
   lightDamage: 30
+  heavyText: {fileID: 1479869537581311442}
+  heavyName: Tester
   heavyDamage: 100
 --- !u!1 &3700717613807566474
 GameObject:

@@ -3,14 +3,26 @@ using UnityEngine;
 
 public class Card : MonoBehaviour
 {
+    public bool newCard = true;
+
+    [Header("Health")]
+    [SerializeField] TextMeshProUGUI maxHealthText;
     public int maxHealth;
+
+    [Header("Light Attack")]
+    [SerializeField] TextMeshProUGUI lightText;
+    public string lightName;
     public int lightDamage;
+
+    [Header("Heavy Attack")]
+    [SerializeField] TextMeshProUGUI heavyText;
+    public string heavyName;
     public int heavyDamage;
 
-    int currentHealth;
-
-    public void Healthchange(int change)
+    void Awake()
     {
-        currentHealth += change;
+        maxHealthText.text = maxHealth.ToString();
+        lightText.text = lightName + ": " + lightDamage.ToString();
+        heavyText.text = heavyName + ": " + heavyDamage.ToString();
     }
 }

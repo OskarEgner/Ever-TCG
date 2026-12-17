@@ -11,6 +11,7 @@ public class SlotManager : MonoBehaviour
     [Header("health")]
     [SerializeField] TextMeshProUGUI healthText;
     [SerializeField] UnityEngine.UI.Image healthImage;
+    public int health;
 
     [Header("Power")]
     [SerializeField] GameObject powerSlot;
@@ -20,12 +21,24 @@ public class SlotManager : MonoBehaviour
 
     public Card creature;
 
+    void Awake()
+    {
+        updateCreature();
+    }
     public void updateCreature()
     {
         creature = creatureSlot.GetComponentInChildren<Card>();
+        if (creature == null) return;
+
+        if (creature.newCard) health = creature.maxHealth;
+        healthText.text = health.ToString();
     }
     public void UpdateHealth(int change)
     {
-        creature.Healthchange(change);
+        if (creature == null) return;
+
+        health = Mathf.Clamp(health += change, 0, creature.maxHealth);
+
+        healthText.text = health.ToString();
     }
 }

@@ -206,10 +206,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0303c4ecd8cf85048838d96168ad4a19, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SlotManager
+  creatureSlot: {fileID: 7269003656423344832}
   healthText: {fileID: 7600131927260656668}
   healthImage: {fileID: 6370657480798882576}
-  powerSlot: {fileID: 0}
+  health: 0
+  powerSlot: {fileID: 4557730492052650578}
   debuffSlot: {fileID: 312098509541053778}
+  creature: {fileID: 0}
 --- !u!1 &3749080835293234236
 GameObject:
   m_ObjectHideFlags: 0
