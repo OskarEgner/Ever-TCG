@@ -329,8 +329,8 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 5381629914587880507}
+  - {fileID: 2672443912438398767}
   - {fileID: 8416616213473276225}
-  - {fileID: 5366215837630995748}
   - {fileID: 1561657517880981949}
   - {fileID: 8642417631613494578}
   - {fileID: 3210746344992202687}
@@ -417,42 +417,6 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
---- !u!1 &5187015155046593369
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 5366215837630995748}
-  m_Layer: 5
-  m_Name: ActivePlayer
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!224 &5366215837630995748
-RectTransform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5187015155046593369}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 2672443912438398767}
-  m_Father: {fileID: 8113702651737016338}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: -69}
-  m_SizeDelta: {x: 1920, y: 1080}
-  m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &5334108700005937795
 GameObject:
   m_ObjectHideFlags: 0
@@ -1322,11 +1286,11 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 5366215837630995748}
+    m_TransformParent: {fileID: 8113702651737016338}
     m_Modifications:
     - target: {fileID: 1899689438248297574, guid: 82232ecaaf5c13c44a169bad6a0dbd3e, type: 3}
       propertyPath: m_Name
-      value: Slot
+      value: ActiveSlot
       objectReference: {fileID: 0}
     - target: {fileID: 5903317889094849798, guid: 82232ecaaf5c13c44a169bad6a0dbd3e, type: 3}
       propertyPath: m_Pivot.x
@@ -1394,7 +1358,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5903317889094849798, guid: 82232ecaaf5c13c44a169bad6a0dbd3e, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: 158
+      value: 89
       objectReference: {fileID: 0}
     - target: {fileID: 5903317889094849798, guid: 82232ecaaf5c13c44a169bad6a0dbd3e, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
